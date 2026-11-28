@@ -1,5 +1,35 @@
 [
   {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "Making sense of RNA sensing: Profiling innate immune activation by RNA-targeting therapeutics",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00351-3?rss=yes",
+    "date": "2026-11-28T17:55:38.269292Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "Optic nerve single-nucleus transcriptomics identifies a human-enriched astrocyte subtype associated with glaucoma genetic risk",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01443-9?rss=yes",
+    "date": "2026-11-28T17:55:36.765395Z"
+  },
+  {
+    "journal": "Science Advances",
+    "title": "Whole-plant visualization of endogenous RNA with an RNA-sensing fluorescence reporter toward single-molecule imaging",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh1555?af=R",
+    "date": "2026-11-28T17:55:35.755215Z"
+  },
+  {
+    "journal": "Science Advances",
+    "title": "Hyperactive alternative RNA splicing facilitates immune escape in small cell lung cancer",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aec9816?af=R",
+    "date": "2026-11-28T17:55:35.671216Z"
+  },
+  {
+    "journal": "Nature Communications",
+    "title": "TransRBP unravels m<sup>6</sup>A-RBP interaction and reveals its disease implications",
+    "link": "https://www.nature.com/articles/s41467-026-79776-z",
+    "date": "2026-11-28T17:55:35.191693Z"
+  },
+  {
     "journal": "Nature Cell Biology",
     "title": "SLBP-independent control of maternal histone mRNA",
     "link": "https://www.nature.com/articles/s41556-026-02141-1",
@@ -2974,35 +3004,5 @@
     "title": "METTL3 promotes cell-cycle progression via activation of transcriptional elongation",
     "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00497-1?rss=yes",
     "date": "2026-09-02T16:36:43.102322Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "\u03b1-Satellite RNA maintains centromeric cohesion through R-loops",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00509-5?rss=yes",
-    "date": "2026-09-02T16:36:42.866954Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Disruption of microhomology-mediated end joining in Ewing sarcoma",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00451-X?rss=yes",
-    "date": "2026-09-02T16:36:42.621558Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Stepwise DNA-unwinding gates TnpB genome-editing activity",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00501-0?rss=yes",
-    "date": "2026-09-02T16:36:42.361855Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Coordination of ALT telomere maintenance across the cell cycle",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00426-0?rss=yes",
-    "date": "2026-09-02T16:36:42.115106Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "A splicing twist from \u03a8",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00507-1?rss=yes",
-    "date": "2026-09-02T16:36:41.865305Z"
   }
 ]
