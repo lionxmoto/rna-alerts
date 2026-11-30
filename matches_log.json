@@ -1,5 +1,53 @@
 [
   {
+    "journal": "Cell Reports",
+    "title": "Maternal obesity programs offspring MASLD Susceptibility through palmitic Acid-Induced FABP1 signaling",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01492-0?rss=yes",
+    "date": "2026-11-30T23:05:56.177574Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "Mitochondrial alt-protein chemoproteomics reveals MMIC as a regulator of mitochondrial cristae structure and function",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01456-7?rss=yes",
+    "date": "2026-11-30T23:05:56.145593Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "The androgen receptor-stress granule axis regulates mRNA sequestration in aromatase inhibitor-resistant ER+ breast cancer",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01500-7?rss=yes",
+    "date": "2026-11-30T23:05:56.115545Z"
+  },
+  {
+    "journal": "Nature Chemical Biology",
+    "title": "Single-cell full-length nascent RNA-seq reveals allele, isoform and strand dynamics",
+    "link": "https://www.nature.com/articles/s41589-026-02407-7",
+    "date": "2026-11-30T23:05:53.876348Z"
+  },
+  {
+    "journal": "Nature Chemical Biology",
+    "title": "Sequence-encoded interactions program internal condensate architecture",
+    "link": "https://www.nature.com/articles/s41589-026-02382-z",
+    "date": "2026-11-30T23:05:53.844612Z"
+  },
+  {
+    "journal": "Nature Structural & Molecular Biology",
+    "title": "piRNA maturation by PUCH\u2013PETISCO\u2013PID-1",
+    "link": "https://www.nature.com/articles/s41594-026-01940-2",
+    "date": "2026-11-30T23:05:52.613555Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "An expanded enzymatic toolkit for recording RNA interaction and localization history",
+    "link": "https://www.nature.com/articles/s41592-026-03306-4",
+    "date": "2026-11-30T23:05:51.080821Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "Expanding the enzymatic toolkit for recording RNA fate",
+    "link": "https://www.nature.com/articles/s41592-026-03307-3",
+    "date": "2026-11-30T23:05:51.046322Z"
+  },
+  {
     "journal": "Molecular Therapy Nucleic Acids",
     "title": "Making sense of RNA sensing: Profiling innate immune activation by RNA-targeting therapeutics",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00351-3?rss=yes",
@@ -2956,53 +3004,5 @@
     "title": "An Epstein-Barr virus-encoded snoRNA directs 2\u2032-O-methylation of human rRNAs to control translation and the viral lytic switch",
     "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00892-2?rss=yes",
     "date": "2026-09-02T16:36:45.386846Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Emergent 3D genome reorganization and graded gene control from the stepwise assembly of transcriptional condensates",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00966-6?rss=yes",
-    "date": "2026-09-02T16:36:45.140385Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "RNA degradation by DIS3 is a necessary step in the resolution of backtracked transcription complexes",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00964-2?rss=yes",
-    "date": "2026-09-02T16:36:44.869708Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Zinc increases stress granule formation by promoting RNA condensation",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00948-4?rss=yes",
-    "date": "2026-09-02T16:36:44.546617Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Mother-infant sharing of gut and vaginal microbes at the species and strain level",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00998-8?rss=yes",
-    "date": "2026-09-02T16:36:44.301410Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "An endonuclease inhibitor unlocks the PA-X shutoff mechanism in influenza A virus",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00999-X?rss=yes",
-    "date": "2026-09-02T16:36:44.040465Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "16S ribosomal RNA modification drives transcript-specific translation efficiency",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)00965-4?rss=yes",
-    "date": "2026-09-02T16:36:43.779830Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "SMD2 reads pseudouridines to regulate mRNA splicing and promote tumorigenesis",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00422-3?rss=yes",
-    "date": "2026-09-02T16:36:43.421479Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "METTL3 promotes cell-cycle progression via activation of transcriptional elongation",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00497-1?rss=yes",
-    "date": "2026-09-02T16:36:43.102322Z"
   }
 ]
