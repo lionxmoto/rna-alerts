@@ -1,5 +1,89 @@
 [
   {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "From self-amplification to engineered replication: Designing next-generation saRNA platforms",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00355-0?rss=yes",
+    "date": "2026-12-04T18:40:32.548777Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "RBM33 is a unique m6A RNA-binding protein that regulates ALKBH5 demethylase activity and substrate selectivity",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00786-0?rss=yes",
+    "date": "2026-12-04T18:40:29.778319Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "PARP1 hyperactivation uncouples transcription from protein expression through nuclear RNA retention",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00720-3?rss=yes",
+    "date": "2026-12-04T18:40:29.665205Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "An image-based CRISPR screen reveals RNA processing control of HP1\u03b1 condensates",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00747-1?rss=yes",
+    "date": "2026-12-04T18:40:29.557425Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Condensates increase the frequency of transcription",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00754-9?rss=yes",
+    "date": "2026-12-04T18:40:29.440134Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Hierarchical buffering of cellular RNA polymerase II pools maintains transcriptional homeostasis",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00745-8?rss=yes",
+    "date": "2026-12-04T18:40:29.333444Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Promoter-proximal pausing enables transcriptional buffering of RNA polymerase II availability",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00740-9?rss=yes",
+    "date": "2026-12-04T18:40:29.234019Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "CDK9-catalyzed phosphorylation of METTL3 promotes RNA polymerase II pause release and drives tumorigenesis",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00782-3?rss=yes",
+    "date": "2026-12-04T18:40:29.116114Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "The elephant in the dark: Is RNA polymerase II limiting for transcription?",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00785-9?rss=yes",
+    "date": "2026-12-04T18:40:29.003481Z"
+  },
+  {
+    "journal": "Science",
+    "title": "From continental exploration to global prediction: Why the future of Antarctic science relies on sustained observations and international collaboration",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aen4327?af=R",
+    "date": "2026-12-04T18:40:27.204671Z"
+  },
+  {
+    "journal": "Science",
+    "title": "More than 20,000 journals boast dubious \u2018impact factors\u2019",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aeo6777?af=R",
+    "date": "2026-12-04T18:40:27.093514Z"
+  },
+  {
+    "journal": "Nature Communications",
+    "title": "First-order polarization process as an alternative to antiferroelectricity",
+    "link": "https://www.nature.com/articles/s41467-026-79545-y",
+    "date": "2026-12-04T18:40:26.809199Z"
+  },
+  {
+    "journal": "Nature Chemical Biology",
+    "title": "Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq",
+    "link": "https://www.nature.com/articles/s41589-026-02381-0",
+    "date": "2026-12-04T18:40:26.536574Z"
+  },
+  {
+    "journal": "Nature Cell Biology",
+    "title": "Emerging roles and regulation of RNA granules in inter-organelle contact sites",
+    "link": "https://www.nature.com/articles/s41556-026-02151-z",
+    "date": "2026-12-04T18:40:24.438446Z"
+  },
+  {
     "journal": "Cell Reports",
     "title": "Disruption of RAE1-mediated heterochromatin anchoring by p53-PATZ1 signaling drives chondrocyte senescence and osteoarthritis",
     "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01462-2?rss=yes",
@@ -2920,89 +3004,5 @@
     "title": "Immunomodulatory LNP-mRNA therapeutics: The next phase of precision immuno-engineering",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00215-5?rss=yes",
     "date": "2026-09-02T16:36:53.000508Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Next-generation experimental techniques for mRNA lipid nanoparticle evaluation and protein interaction analysis",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00216-7?rss=yes",
-    "date": "2026-09-02T16:36:52.762313Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Tuning lipid nanoparticle pKa to exploit the vitronectin corona for tumor-selective mRNA delivery to the lung",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00191-5?rss=yes",
-    "date": "2026-09-02T16:36:52.526270Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Leveraging the unique properties of RNA aptamers to quantify the fraction of receptors occupied by ligands",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00187-3?rss=yes",
-    "date": "2026-09-02T16:36:52.270811Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Coupled carrier-message engineering for low-dose mRNA vaccination",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00180-0?rss=yes",
-    "date": "2026-09-02T16:36:52.026268Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Harnessing the endosomal escape compartment as a strategy to enhance RNA delivery via lipid nanoparticles",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00189-7?rss=yes",
-    "date": "2026-09-02T16:36:51.794611Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "circRNA-programmed macrophages enable localized antibody therapy",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00181-2?rss=yes",
-    "date": "2026-09-02T16:36:51.559731Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "A skip in time: Frame-restoring exon skipping counters premature aging in Werner syndrome",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00190-3?rss=yes",
-    "date": "2026-09-02T16:36:51.322117Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "A new role for an old player: The rabies virus phosphoprotein as an RNA chaperone, helicase, and immune evasion hub",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00179-4?rss=yes",
-    "date": "2026-09-02T16:36:51.078732Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "In the age of mRNA vaccines: Linear or circular mRNA?",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00198-8?rss=yes",
-    "date": "2026-09-02T16:36:50.829418Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Multiplex gene editing to target the roots of hepatitis B virus infection",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00197-6?rss=yes",
-    "date": "2026-09-02T16:36:50.570050Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "MASQ: Toward clinical quantification of disease-associated alternative splicing",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00192-7?rss=yes",
-    "date": "2026-09-02T16:36:50.318997Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Making base editing accessible: Evaluating computational workflows for ABE-mediated gene knockout",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00185-X?rss=yes",
-    "date": "2026-09-02T16:36:50.064006Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "snoRNAs: New players in CKD biomarkers",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00184-8?rss=yes",
-    "date": "2026-09-02T16:36:49.811810Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Quieting the carrier: Matching delivery to immunology in anti-inflammatory mRNA therapy",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00177-0?rss=yes",
-    "date": "2026-09-02T16:36:49.521170Z"
   }
 ]
