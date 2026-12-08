@@ -1,5 +1,23 @@
 [
   {
+    "journal": "Nature Communications",
+    "title": "Single-cell atlas reveals reactivation of chronic toxoplasmosis proceeds through a sequential developmental cascade",
+    "link": "https://www.nature.com/articles/s41467-026-79840-8",
+    "date": "2026-12-08T21:42:42.516368Z"
+  },
+  {
+    "journal": "Nature Neuroscience",
+    "title": "Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis",
+    "link": "https://www.nature.com/articles/s41593-026-02524-5",
+    "date": "2026-12-08T21:42:40.998114Z"
+  },
+  {
+    "journal": "Nature Biotechnology",
+    "title": "Mismatch-programmed ADARs enable precision adenine and cytosine DNA base editing",
+    "link": "https://www.nature.com/articles/s41587-026-03367-y",
+    "date": "2026-12-08T21:42:40.724341Z"
+  },
+  {
     "journal": "Molecular Therapy Nucleic Acids",
     "title": "Enabling aptamer sequence, structure, and characterization data curation for virus-related targets through AptViralDB",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00360-4?rss=yes",
@@ -2986,23 +3004,5 @@
     "title": "A DNA-guided prokaryotic argonaute enables programmable RNA cleavage for sequencing and quality control of in vitro-transcribed RNAs",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00154-X?rss=yes",
     "date": "2026-09-02T16:36:55.221922Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Milk-derived extracellular vesicles loaded with miR-146a-5p as a novel therapeutic strategy for allergic airway inflammation",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00151-4?rss=yes",
-    "date": "2026-09-02T16:36:54.967867Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Therapeutic rescue of pathogenic asparaginyl-tRNA synthetase alleles",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00150-2?rss=yes",
-    "date": "2026-09-02T16:36:54.724426Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "A novel role of circCPSF6 regulating antiviral innate immunity via miR-665 and PCBP2-IPS-1 axis in IAV infection",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00144-7?rss=yes",
-    "date": "2026-09-02T16:36:54.481158Z"
   }
 ]
