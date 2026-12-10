@@ -1,5 +1,41 @@
 [
   {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "A single-nucleotide change in the Kozak sequence enhances protein expression from IVT mRNA",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00357-4?rss=yes",
+    "date": "2026-12-10T00:34:04.915874Z"
+  },
+  {
+    "journal": "Developmental Cell",
+    "title": "An antisense RNA forms R-loop to facilitate the transcription of CBF genes and plant cold acclimation",
+    "link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00406-5?rss=yes",
+    "date": "2026-12-10T00:34:04.242205Z"
+  },
+  {
+    "journal": "Developmental Cell",
+    "title": "XR1 promotes PCSK9 to restrain cancer-associated fibroblast lipid metabolism and CD8+ T cell immunity in pancreatic ductal adenocarcinoma",
+    "link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00438-7?rss=yes",
+    "date": "2026-12-10T00:34:04.197828Z"
+  },
+  {
+    "journal": "Developmental Cell",
+    "title": "NSUN2-mediated m5C modifications enhance glutamine metabolism and inflammatory activation of macrophages during sepsis",
+    "link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00403-X?rss=yes",
+    "date": "2026-12-10T00:34:04.153287Z"
+  },
+  {
+    "journal": "Nature Neuroscience",
+    "title": "The maternal brain after injury",
+    "link": "https://www.nature.com/articles/s41593-026-02558-9",
+    "date": "2026-12-10T00:34:00.613807Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "Young donor extracellular vesicles enhance mRNA vaccination in aged mice",
+    "link": "https://www.nature.com/articles/s41586-026-11131-0",
+    "date": "2026-12-10T00:33:59.211913Z"
+  },
+  {
     "journal": "Nature Communications",
     "title": "Single-cell atlas reveals reactivation of chronic toxoplasmosis proceeds through a sequential developmental cascade",
     "link": "https://www.nature.com/articles/s41467-026-79840-8",
@@ -2968,41 +3004,5 @@
     "title": "Accurately modeling RNase H-mediated antisense oligonucleotide efficacy",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00175-7?rss=yes",
     "date": "2026-09-02T16:36:56.701424Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Development of gemcitabine-modified multimodal miR-129 mimic as a novel therapeutic in non-small cell lung cancer",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00168-X?rss=yes",
-    "date": "2026-09-02T16:36:56.458624Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Lipid nanoparticles enable mRNA delivery to diverse cell types of the inner Retina",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00167-8?rss=yes",
-    "date": "2026-09-02T16:36:56.200825Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Y-RNAs and their fragments reflect kidney injury in diabetic kidney disease",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00169-1?rss=yes",
-    "date": "2026-09-02T16:36:55.961428Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Systemically delivered mRNA-LNPs transfect primary and secondary liver tumors",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00160-5?rss=yes",
-    "date": "2026-09-02T16:36:55.723567Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Optimizing twin prime editing components for scalable genome editing and therapy in spinocerebellar ataxia type 3",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00159-9?rss=yes",
-    "date": "2026-09-02T16:36:55.474679Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "A DNA-guided prokaryotic argonaute enables programmable RNA cleavage for sequencing and quality control of in vitro-transcribed RNAs",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00154-X?rss=yes",
-    "date": "2026-09-02T16:36:55.221922Z"
   }
 ]
