@@ -1,6 +1,42 @@
 [
   {
     "journal": "Molecular Therapy Nucleic Acids",
+    "title": "The mRNA m7G cap in vaccine development: A descriptive review of cap biology, engineering strategies, and immunological consequences",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00251-9?rss=yes",
+    "date": "2026-12-11T03:00:21.633036Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "RNA-binding protein RBM34 promotes hepatic fibrosis by enhancing DROSHA-mediated nuclear export of Loxl2 mRNA",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01551-2?rss=yes",
+    "date": "2026-12-11T03:00:20.351827Z"
+  },
+  {
+    "journal": "Cell",
+    "title": "Mapping transcriptional responses to cellular perturbations with RNA fingerprinting",
+    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01119-0?rss=yes",
+    "date": "2026-12-11T03:00:19.894979Z"
+  },
+  {
+    "journal": "Cell",
+    "title": "mRNA-encoding CD19-targeting T cell engager for refractory immune thrombocytopenia",
+    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01012-3?rss=yes",
+    "date": "2026-12-11T03:00:19.672449Z"
+  },
+  {
+    "journal": "Cell",
+    "title": "Mechanisms of transcription control by distal enhancers from single-gene nanoscopy",
+    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01130-X?rss=yes",
+    "date": "2026-12-11T03:00:19.449805Z"
+  },
+  {
+    "journal": "Nature Communications",
+    "title": "Structure and active site configuration of the hovlinc ribozyme",
+    "link": "https://www.nature.com/articles/s41467-026-80050-5",
+    "date": "2026-12-11T03:00:17.945431Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
     "title": "A single-nucleotide change in the Kozak sequence enhances protein expression from IVT mRNA",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00357-4?rss=yes",
     "date": "2026-12-10T00:34:04.915874Z"
@@ -2968,41 +3004,5 @@
     "title": "A scalable platform for dumbbell siRNA production using engineered Td PIE in probiotic E. coli",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00201-5?rss=yes",
     "date": "2026-09-02T16:36:58.167971Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Intranasal Tat-modified PEG-PCL nanomicelles delivering anti-RelA siRNA attenuate ischemia-reperfusion injury",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00199-X?rss=yes",
-    "date": "2026-09-02T16:36:57.937578Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Quantum molecular resonance and secretome synergistically unlocks a protective ceRNA axis in the human retinal pigment epithelium",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00205-2?rss=yes",
-    "date": "2026-09-02T16:36:57.702884Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Design and development of lipid nanoparticle formulations for brain gene therapy",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00196-4?rss=yes",
-    "date": "2026-09-02T16:36:57.452449Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Physiologically based pharmacokinetic modeling of mRNA therapeutics: A multiscale framework for LNP and antibody trafficking in mice",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00173-3?rss=yes",
-    "date": "2026-09-02T16:36:57.209614Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "ADAR RNA editing for cardiovascular disease: Targeting B4GALT1 to modulate lipid metabolism through reduced galactosyltransferase activity",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00172-1?rss=yes",
-    "date": "2026-09-02T16:36:56.948801Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Accurately modeling RNase H-mediated antisense oligonucleotide efficacy",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00175-7?rss=yes",
-    "date": "2026-09-02T16:36:56.701424Z"
   }
 ]
