@@ -1,6 +1,36 @@
 [
   {
     "journal": "Molecular Therapy Nucleic Acids",
+    "title": "MYCN silencing in neuroblastoma is mediated by microRNA-192 targeting CTCF",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00368-9?rss=yes",
+    "date": "2026-12-12T03:00:30.381107Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "Biphasic dose response of circRNAs derived from cancer-resistant bat in human tumors",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00367-7?rss=yes",
+    "date": "2026-12-12T03:00:30.336540Z"
+  },
+  {
+    "journal": "Science Immunology",
+    "title": "DAP3 deficiency promotes mitochondrial dsRNA formation and innate immune activation",
+    "link": "https://www.science.org/doi/abs/10.1126/sciimmunol.ady5426?af=R",
+    "date": "2026-12-12T03:00:27.494143Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "Dissection of context-dependent RNA colocalization landscapes from subcellular spatial transcriptomics data",
+    "link": "https://www.nature.com/articles/s41592-026-03366-6",
+    "date": "2026-12-12T03:00:25.330503Z"
+  },
+  {
+    "journal": "Nature Medicine",
+    "title": "Delivering on the promise of cancer vaccines",
+    "link": "https://www.nature.com/articles/s41591-026-04827-3",
+    "date": "2026-12-12T03:00:23.954156Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
     "title": "The mRNA m7G cap in vaccine development: A descriptive review of cap biology, engineering strategies, and immunological consequences",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00251-9?rss=yes",
     "date": "2026-12-11T03:00:21.633036Z"
@@ -2974,35 +3004,5 @@
     "title": "Codon-optimized Npc1 mRNA corrects Niemann-Pick type C1 disease phenotypes in vitro and in vivo",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00193-9?rss=yes",
     "date": "2026-09-02T16:36:59.367698Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "The lncRNA, CyKILRb acts as a ceRNA for tumor suppressive microRNA to augment oncogenic phenotype via induction of PIK3R2/PI3K/AKT axis",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00214-3?rss=yes",
-    "date": "2026-09-02T16:36:59.123903Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "PIWIL2 drives stroke progression via modulation of NF-\u03baB signaling",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00208-8?rss=yes",
-    "date": "2026-09-02T16:36:58.885654Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "NADPH oxidase 3 inhibition preserves hearing in mice after stereotactic radiosurgery",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00207-6?rss=yes",
-    "date": "2026-09-02T16:36:58.651421Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Long non-coding RNAs in the CFTR locus: New transcriptional regulators of CFTR gene expression",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00210-6?rss=yes",
-    "date": "2026-09-02T16:36:58.407535Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "A scalable platform for dumbbell siRNA production using engineered Td PIE in probiotic E. coli",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00201-5?rss=yes",
-    "date": "2026-09-02T16:36:58.167971Z"
   }
 ]
