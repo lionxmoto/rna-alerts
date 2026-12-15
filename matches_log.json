@@ -1,6 +1,30 @@
 [
   {
     "journal": "Molecular Therapy Nucleic Acids",
+    "title": "A chemo-enzymatic platform for precise poly(A) tail engineering to enhance mRNA performance",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00373-2?rss=yes",
+    "date": "2026-12-15T07:17:22.636420Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "The aptamer biotech renaissance: New opportunities, old challenges, and the road to clinical translation",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00375-6?rss=yes",
+    "date": "2026-12-15T07:17:22.607000Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "Massively parallel analysis of coding mutations with CodonPrime",
+    "link": "https://www.nature.com/articles/s41592-026-03364-8",
+    "date": "2026-12-15T07:17:19.470484Z"
+  },
+  {
+    "journal": "Nature Genetics",
+    "title": "The evolution of gene regulatory programs controlling gonadal development in primates",
+    "link": "https://www.nature.com/articles/s41588-026-02866-7",
+    "date": "2026-12-15T07:17:19.377362Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
     "title": "MYCN silencing in neuroblastoma is mediated by microRNA-192 targeting CTCF",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00368-9?rss=yes",
     "date": "2026-12-12T03:00:30.381107Z"
@@ -2980,29 +3004,5 @@
     "title": "Adenovirus vector-mediated delivery of the CRISPR-CasRx system enables gene knockdown with suppressed collateral activity",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00228-3?rss=yes",
     "date": "2026-09-02T16:37:00.351571Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Sub-stoichiometric 5-methoxyuridine modification enables tunable immune evasion and protein expression from synthetic mRNAs",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00229-5?rss=yes",
-    "date": "2026-09-02T16:37:00.089625Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "ESCRT-I complex enhances therapeutic efficacy of ASO drugs by regulating endosomal escape and glucose homeostasis",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00223-4?rss=yes",
-    "date": "2026-09-02T16:36:59.845957Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Fast activity prediction of chemically modified siRNAs via structure-based energy calculations and inference-augmented tabular deep learning",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00200-3?rss=yes",
-    "date": "2026-09-02T16:36:59.606850Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Codon-optimized Npc1 mRNA corrects Niemann-Pick type C1 disease phenotypes in vitro and in vivo",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00193-9?rss=yes",
-    "date": "2026-09-02T16:36:59.367698Z"
   }
 ]
