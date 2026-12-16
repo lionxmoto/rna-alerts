@@ -1,5 +1,83 @@
 [
   {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "Non-viral delivery of CRISPR to the outer retina: Advances and challenges of targeting photoreceptors and retinal pigmented epithelium",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00372-0?rss=yes",
+    "date": "2026-12-16T19:45:57.326961Z"
+  },
+  {
+    "journal": "Cell Systems",
+    "title": "Categorization and analysis of 16 computational methods for estimating cell potency from single-cell RNA-seq data",
+    "link": "https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00244-9?rss=yes",
+    "date": "2026-12-16T19:45:56.825048Z"
+  },
+  {
+    "journal": "Cell Systems",
+    "title": "Maternal smoking in early pregnancy disrupts placental function through syncytiotrophoblast and macrophage dysregulation",
+    "link": "https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00267-X?rss=yes",
+    "date": "2026-12-16T19:45:56.776753Z"
+  },
+  {
+    "journal": "Cell Systems",
+    "title": "Early placental cellular programs disrupted by smoking",
+    "link": "https://www.cell.com/cell-systems/fulltext/S2405-4712(26)00295-4?rss=yes",
+    "date": "2026-12-16T19:45:56.732883Z"
+  },
+  {
+    "journal": "Nature Cell Biology",
+    "title": "ALS- and FTD-associated TIA1 derepresses cGAS translation and potentiates innate immune signalling",
+    "link": "https://www.nature.com/articles/s41556-026-02150-0",
+    "date": "2026-12-16T19:45:52.022356Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "Optopharmacological tools for spatiotemporal control of oxytocin signaling in the central nervous system and periphery",
+    "link": "https://www.nature.com/articles/s41592-026-03394-2",
+    "date": "2026-12-16T19:45:51.873691Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "Evidence for superconductivity onset at about 270 K in pressurized ternary La\u2013Sc\u2013H",
+    "link": "https://www.nature.com/articles/s41586-026-11437-z",
+    "date": "2026-12-16T19:45:49.969150Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "A selective antimycobacterial agent targeting a unique site on the ribosome",
+    "link": "https://www.nature.com/articles/s41586-026-11422-6",
+    "date": "2026-12-16T19:45:49.923557Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "Spatial single-cell transcriptome\u2013translatome co-profiling in the ageing brain",
+    "link": "https://www.nature.com/articles/s41586-026-11434-2",
+    "date": "2026-12-16T19:45:49.878374Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "Autoantibody-bound extracellular MDA5 filaments on LINE RNA drive autoimmunity",
+    "link": "https://www.nature.com/articles/s41586-026-11405-7",
+    "date": "2026-12-16T19:45:49.833533Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "Evidence for superconductivity above 270 K in pressurized ternary La\u2013Sc\u2013H",
+    "link": "https://www.nature.com/articles/s41586-026-11438-y",
+    "date": "2026-12-16T19:45:49.787633Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "Evidence for superconductivity onset close to 270 K in pressurized ternary La\u2013Sc\u2013H",
+    "link": "https://www.nature.com/articles/s41586-026-11367-w",
+    "date": "2026-12-16T19:45:49.742140Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "A paired superficial adenohypophysis is ancestral for jawed vertebrates",
+    "link": "https://www.nature.com/articles/s41586-026-11390-x",
+    "date": "2026-12-16T19:45:49.697207Z"
+  },
+  {
     "journal": "Nature Cell Biology",
     "title": "A sex-resolved single-cell multi-omic atlas of mouse liver ageing",
     "link": "https://www.nature.com/articles/s41556-026-02138-w",
@@ -2920,89 +2998,5 @@
     "title": "Excess intracellular lactate represses mRNA translation and tumor progression through lactate-tRNA charging",
     "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00512-5?rss=yes",
     "date": "2026-09-04T10:08:56.900667Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Pervasive noise in human pre-mRNA splice site selection",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00510-1?rss=yes",
-    "date": "2026-09-04T10:08:56.654542Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Thermo-sensing mechanisms of splicing control by nuclear stress bodies",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00423-5?rss=yes",
-    "date": "2026-09-04T10:08:56.417550Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Ac4C adds a new letter to the mRNA medicine lexicon",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00558-7?rss=yes",
-    "date": "2026-09-04T10:08:56.182695Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Hot and Sp(l)icy phosphatase: A potential thermosensor in mammals",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00556-3?rss=yes",
-    "date": "2026-09-04T10:08:55.944154Z"
-  },
-  {
-    "journal": "Nature Communications",
-    "title": "Drought development characteristics modulate global dry\u2013wet abrupt alternation through distinct land\u2013atmosphere feedbacks",
-    "link": "https://www.nature.com/articles/s41467-026-77272-y",
-    "date": "2026-09-04T10:08:54.132460Z"
-  },
-  {
-    "journal": "Science Translational Medicine",
-    "title": "MicroRNA-224 orchestrates BMP and TGF\u03b2 signaling and is a therapeutic target in preclinical pulmonary arterial hypertension",
-    "link": "https://www.science.org/doi/abs/10.1126/scitranslmed.aef6676?af=R",
-    "date": "2026-09-02T19:43:43.524610Z",
-    "doi": "10.1126/scitranslmed.aef6676"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "Restoring pre-osteoarthritis cartilage matrix integrity via Col9 mRNA halts osteoarthritis progression",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef9739?af=R",
-    "date": "2026-09-02T19:43:42.836835Z",
-    "doi": "10.1126/sciadv.aef9739"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "Hijacking pre-tRNA enables LTR-retrotransposon\u2013initiated constitutive heterochromatin formation",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aef2333?af=R",
-    "date": "2026-09-02T19:43:42.778798Z",
-    "doi": "10.1126/sciadv.aef2333"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "A newly established reverse genetic system for a circular RNA virus reveals new requirements for infection and its biocontrol potential",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed1511?af=R",
-    "date": "2026-09-02T19:43:42.721165Z",
-    "doi": "10.1126/sciadv.aed1511"
-  },
-  {
-    "journal": "Nature Medicine",
-    "title": "Isthmin 2 could determine the early origins of preeclampsia and fetal growth restriction",
-    "link": "https://www.nature.com/articles/s41591-026-04604-2",
-    "date": "2026-09-02T19:43:41.201115Z",
-    "doi": "10.1038/s41591-026-04604-2"
-  },
-  {
-    "journal": "Nature",
-    "title": "Functional chimeric mRNAs encode proteins in mammalian immunity",
-    "link": "https://www.nature.com/articles/s41586-026-10982-x",
-    "date": "2026-09-02T19:43:41.016614Z",
-    "doi": "10.1038/s41586-026-10982-x"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Focal ischemia induces genome-wide accumulation of R-loops in the brain",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00225-8?rss=yes",
-    "date": "2026-09-02T16:37:01.093122Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "MicroRNA-sensing plasmid system for dynamic control of functional ion channel expression",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00226-X?rss=yes",
-    "date": "2026-09-02T16:37:00.847985Z"
   }
 ]
