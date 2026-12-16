@@ -1,5 +1,17 @@
 [
   {
+    "journal": "Nature Cell Biology",
+    "title": "A sex-resolved single-cell multi-omic atlas of mouse liver ageing",
+    "link": "https://www.nature.com/articles/s41556-026-02138-w",
+    "date": "2026-12-16T04:38:32.938975Z"
+  },
+  {
+    "journal": "Nature Genetics",
+    "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2",
+    "link": "https://www.nature.com/articles/s41588-026-02874-7",
+    "date": "2026-12-16T04:38:31.310508Z"
+  },
+  {
     "journal": "Molecular Therapy Nucleic Acids",
     "title": "A chemo-enzymatic platform for precise poly(A) tail engineering to enhance mRNA performance",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00373-2?rss=yes",
@@ -2992,17 +3004,5 @@
     "title": "MicroRNA-sensing plasmid system for dynamic control of functional ion channel expression",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00226-X?rss=yes",
     "date": "2026-09-02T16:37:00.847985Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Evaluation of lipid nanoparticle adjuvants with different PEG lipid ratios and phospholipid modifications in non-human primates",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00170-8?rss=yes",
-    "date": "2026-09-02T16:37:00.606122Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Adenovirus vector-mediated delivery of the CRISPR-CasRx system enables gene knockdown with suppressed collateral activity",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00228-3?rss=yes",
-    "date": "2026-09-02T16:37:00.351571Z"
   }
 ]
