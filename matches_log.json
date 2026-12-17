@@ -1,6 +1,96 @@
 [
   {
     "journal": "Molecular Therapy Nucleic Acids",
+    "title": "Restoring microRNA-181a in tendinopathy: A credible molecular brake, and the distance still to travel",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00384-7?rss=yes",
+    "date": "2026-12-17T16:15:09.552053Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Live imaging of cytosol-accessible dsRNA illuminates the dynamics of dsRNA formation and shielding during picornavirus infection",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00783-5?rss=yes",
+    "date": "2026-12-17T16:15:07.627914Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Unfolded proteins drive m6A-dependent paraspeckle collapse to facilitate RNA export",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00793-8?rss=yes",
+    "date": "2026-12-17T16:15:07.521259Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Rainbow Nucleus charts dynamic interactome of membrane-less organelles",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00788-4?rss=yes",
+    "date": "2026-12-17T16:15:07.415186Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "An SMN2 splicing-correcting antisense oligonucleotide promotes gene looping and transcription activation",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00714-8?rss=yes",
+    "date": "2026-12-17T16:15:07.299248Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "FACT depletion results in a temporal cascade of chromatin disruption preceding transcriptional collapse in stem cells",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00790-2?rss=yes",
+    "date": "2026-12-17T16:15:07.192422Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Nucleosome organization defines promoter architecture but does not dictate transcriptional output",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00791-4?rss=yes",
+    "date": "2026-12-17T16:15:07.086258Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "A sequence-encoded promoter-proximal super pause stabilizes an offline RNA polymerase II state",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00741-0?rss=yes",
+    "date": "2026-12-17T16:15:06.980655Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Oncogenic histone hyperacetylation drives acute myeloid leukemia through enforced transcription initiation of leukemogenic genes",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00756-2?rss=yes",
+    "date": "2026-12-17T16:15:06.863325Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "RBM33 induces leukemogenic chromatin remodeling in AML through eRNA m6A demethylation",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00715-X?rss=yes",
+    "date": "2026-12-17T16:15:06.742861Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "Adaptamers enable convenient, on-demand gene therapy",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00826-9?rss=yes",
+    "date": "2026-12-17T16:15:06.642745Z"
+  },
+  {
+    "journal": "Molecular Cell",
+    "title": "RBM33 reshapes leukemic chromatin through enhancer RNA demethylation",
+    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00828-2?rss=yes",
+    "date": "2026-12-17T16:15:06.529922Z"
+  },
+  {
+    "journal": "Science Advances",
+    "title": "HSFA1-LncRNA-WDR5a module promotes protein translation to enhance plant thermotolerance",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aek6005?af=R",
+    "date": "2026-12-17T16:15:05.508948Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "LongBench: a bulk and single-cell reference dataset for benchmarking long-read RNA sequencing",
+    "link": "https://www.nature.com/articles/s41592-026-03353-x",
+    "date": "2026-12-17T16:15:04.389109Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "Long-read RNA sequencing comes of age",
+    "link": "https://www.nature.com/articles/s41592-026-03352-y",
+    "date": "2026-12-17T16:15:04.276588Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
     "title": "Non-viral delivery of CRISPR to the outer retina: Advances and challenges of targeting photoreceptors and retinal pigmented epithelium",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00372-0?rss=yes",
     "date": "2026-12-16T19:45:57.326961Z"
@@ -2908,95 +2998,5 @@
     "title": "Nucleoside-modified circRNA: Reduced immunogenicity and expansive applications beyond vaccines",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00240-4?rss=yes",
     "date": "2026-09-05T10:07:49.999684Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Engineering microRNAs as multimodal cancer therapeutics",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00245-3?rss=yes",
-    "date": "2026-09-05T10:07:49.906701Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "From codon optimization to AI-guided sequence design for engineered biological functions",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00243-X?rss=yes",
-    "date": "2026-09-05T10:07:49.811448Z"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "Messenger RNA delivery of a dual CD25/CD122 affinity-tuned IL-2 variant prolongs exposure and potentiates antitumor T cell immunity",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeh9215?af=R",
-    "date": "2026-09-05T10:07:46.671486Z"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "Amplification of RNA for identification of Zika and HCV in whole blood",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeb6129?af=R",
-    "date": "2026-09-05T10:07:46.576165Z"
-  },
-  {
-    "journal": "Nature Methods",
-    "title": "Protein nanocages empower RNA profiling",
-    "link": "https://www.nature.com/articles/s41592-026-03232-5",
-    "date": "2026-09-05T10:07:45.308848Z"
-  },
-  {
-    "journal": "Nature Medicine",
-    "title": "Prediction of maternal and infant outcomes from longitudinal electronic health records with a Mother-Child AI agent",
-    "link": "https://www.nature.com/articles/s41591-026-04694-y",
-    "date": "2026-09-05T10:07:45.133558Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Targeting liver angiotensinogen with siRNA enhances podocyte regeneration through renin lineage cells in experimental kidney disease",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00236-2?rss=yes",
-    "date": "2026-09-04T10:08:59.834473Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "PCBP2 facilitates miR-93-5p-mediated repression of GDF11 in HCC cell lines",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00237-4?rss=yes",
-    "date": "2026-09-04T10:08:59.587405Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "miRNA-34a-5p is a novel biomarker and modulator of the radioresponse in esophageal adenocarcinoma",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00235-0?rss=yes",
-    "date": "2026-09-04T10:08:59.353192Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "The regulation of COX-2, ABCA1, and ABCG1 by the lncRNA PACERR links the inflammatory response and cholesterol homeostasis",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01012-0?rss=yes",
-    "date": "2026-09-04T10:08:58.224083Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Cryo-EM structures of CCHFV polymerase reveal a stepwise initiation stabilization pathway and a dual-site inhibition mechanism",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01023-5?rss=yes",
-    "date": "2026-09-04T10:08:57.986414Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Membrane engagement by the HLA-A cytoplasmic tail regulates endocytosis and surface retention",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01018-1?rss=yes",
-    "date": "2026-09-04T10:08:57.741713Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Selective decay of interferon mRNAs controls antiviral immunity and innate memory",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00508-3?rss=yes",
-    "date": "2026-09-04T10:08:57.381972Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "A protein-dependent riboswitch activates ribosomal frameshifting in cardioviruses",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00522-8?rss=yes",
-    "date": "2026-09-04T10:08:57.139300Z"
-  },
-  {
-    "journal": "Molecular Cell",
-    "title": "Excess intracellular lactate represses mRNA translation and tumor progression through lactate-tRNA charging",
-    "link": "https://www.cell.com/molecular-cell/fulltext/S1097-2765(26)00512-5?rss=yes",
-    "date": "2026-09-04T10:08:56.900667Z"
   }
 ]
