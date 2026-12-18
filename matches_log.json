@@ -1,6 +1,66 @@
 [
   {
     "journal": "Molecular Therapy Nucleic Acids",
+    "title": "DNA template heterogeneity and in vitro transcription reaction conditions impact mRNA poly(A) tail length and heterogeneity",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00374-4?rss=yes",
+    "date": "2026-12-18T16:02:33.584118Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "Traffic Jam activates the Flamenco piRNA cluster locus and the Piwi pathway to ensure transposon silencing and Drosophila fertility",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01630-X?rss=yes",
+    "date": "2026-12-18T16:02:31.859549Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "NOP2 selectively promotes rRNA maturation to drive 60S ribosome biogenesis and nucleolar hypertrophy in kidney cancer cells",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01555-X?rss=yes",
+    "date": "2026-12-18T16:02:31.775238Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "A-to-I hyperediting targets transposable element-derived dsRNAs and is essential for viability in parthenogenetic crayfish",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01571-8?rss=yes",
+    "date": "2026-12-18T16:02:31.697841Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "Poised to remember: RNA polymerase II pausing and poising in antiviral natural killer cells",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01568-8?rss=yes",
+    "date": "2026-12-18T16:02:31.622050Z"
+  },
+  {
+    "journal": "Science",
+    "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aej0732?af=R",
+    "date": "2026-12-18T16:02:30.358698Z"
+  },
+  {
+    "journal": "Science",
+    "title": "mRNAs undergo 5\u2032 nucleotide additions in response to UTP fluctuations",
+    "link": "https://www.science.org/doi/abs/10.1126/science.aef0738?af=R",
+    "date": "2026-12-18T16:02:30.278841Z"
+  },
+  {
+    "journal": "Nature Communications",
+    "title": "Transcriptional bridge converts DNA lesion geometries into polarized R-loop transcripts",
+    "link": "https://www.nature.com/articles/s41467-026-80163-x",
+    "date": "2026-12-18T16:02:29.985428Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "REFLEX enables targeted mRNA capture with massively scaled profiling of cell states",
+    "link": "https://www.nature.com/articles/s41592-026-03331-3",
+    "date": "2026-12-18T16:02:29.700665Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "An efficient, effective and interpretable protein language model using sparse experts",
+    "link": "https://www.nature.com/articles/s41592-026-03411-4",
+    "date": "2026-12-18T16:02:29.622648Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
     "title": "Restoring microRNA-181a in tendinopathy: A credible molecular brake, and the distance still to travel",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00384-7?rss=yes",
     "date": "2026-12-17T16:15:09.552053Z"
@@ -2938,65 +2998,5 @@
     "title": "Structure-based design of soluble prefusion-stabilized herpes simplex virus type 2 glycoprotein B antigens",
     "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01014-4?rss=yes",
     "date": "2026-09-09T10:08:58.085220Z"
-  },
-  {
-    "journal": "Nature Chemical Biology",
-    "title": "A sequence motif enables widespread use of noncanonical redox cofactors in natural enzymes",
-    "link": "https://www.nature.com/articles/s41589-026-02315-w",
-    "date": "2026-09-09T10:08:55.803717Z"
-  },
-  {
-    "journal": "Nature Chemical Biology",
-    "title": "Pyridoxal-phosphate-dependent biosynthesis of aminovaleramide by AvaS in tRNA",
-    "link": "https://www.nature.com/articles/s41589-026-02303-0",
-    "date": "2026-09-09T10:08:55.676741Z"
-  },
-  {
-    "journal": "Nature Structural & Molecular Biology",
-    "title": "Architecture of a DNA-guided Cas12a",
-    "link": "https://www.nature.com/articles/s41594-026-01894-5",
-    "date": "2026-09-09T10:08:55.444799Z"
-  },
-  {
-    "journal": "Nature Medicine",
-    "title": "Inhaled siRNA therapy targeting RAGE for pulmonary inflammation: a first-in-human randomized trial",
-    "link": "https://www.nature.com/articles/s41591-026-04607-z",
-    "date": "2026-09-09T10:08:54.731530Z"
-  },
-  {
-    "journal": "Nature Chemical Biology",
-    "title": "Directed evolution of Lantern enables rapid RNA and protein proximity labeling",
-    "link": "https://www.nature.com/articles/s41589-026-02313-y",
-    "date": "2026-09-08T10:09:16.710544Z"
-  },
-  {
-    "journal": "Nature Chemical Biology",
-    "title": "Evolving faster proximity chemistry",
-    "link": "https://www.nature.com/articles/s41589-026-02296-w",
-    "date": "2026-09-08T10:09:16.620013Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Complementation of a human disease phenotype by intercellular mRNA transfer",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01037-5?rss=yes",
-    "date": "2026-09-07T10:08:31.547623Z"
-  },
-  {
-    "journal": "Nature Genetics",
-    "title": "Training as infrastructure for biological data science in wartime Ukraine",
-    "link": "https://www.nature.com/articles/s41588-026-02702-y",
-    "date": "2026-09-07T10:08:28.710733Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Type IV-C CRISPR-Cas effector complexes recognize double-stranded DNA and switch on collateral cleavage of ssDNA and RNA",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01017-X?rss=yes",
-    "date": "2026-09-06T10:08:29.763232Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Nucleoside-modified circRNA: Reduced immunogenicity and expansive applications beyond vaccines",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00240-4?rss=yes",
-    "date": "2026-09-05T10:07:49.999684Z"
   }
 ]
