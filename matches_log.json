@@ -1,6 +1,42 @@
 [
   {
     "journal": "Molecular Therapy Nucleic Acids",
+    "title": "From microRNA inhibition to microRNA precision medicine in atrial fibrillation",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00383-5?rss=yes",
+    "date": "2026-12-19T15:20:23.875595Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "mRNA-encoded antibody cocktails against ricin and beyond",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00376-8?rss=yes",
+    "date": "2026-12-19T15:20:23.653939Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "RAP multimerization promotes potent binding and protection from LRP1-mediated viral infection",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01607-4?rss=yes",
+    "date": "2026-12-19T15:20:22.088890Z"
+  },
+  {
+    "journal": "Cell Reports",
+    "title": "NSUN2-mediated m5C methylation enhances IARS2 mRNA stability through YBX1 to promote temozolomide resistance in glioblastoma",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01605-0?rss=yes",
+    "date": "2026-12-19T15:20:21.867174Z"
+  },
+  {
+    "journal": "Science Advances",
+    "title": "A distinct RNA-directed DNA methylation mechanism drives the pioneering round of DNA methylation in plants",
+    "link": "https://www.science.org/doi/abs/10.1126/sciadv.ael4103?af=R",
+    "date": "2026-12-19T15:20:20.564093Z"
+  },
+  {
+    "journal": "Nature Communications",
+    "title": "Disulfonated stilbene promotes exciton dissociation in cobalt single-atom COFs for photo-fenton-like water decontamination",
+    "link": "https://www.nature.com/articles/s41467-026-80998-4",
+    "date": "2026-12-19T15:20:19.743497Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
     "title": "DNA template heterogeneity and in vitro transcription reaction conditions impact mRNA poly(A) tail length and heterogeneity",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00374-4?rss=yes",
     "date": "2026-12-18T16:02:33.584118Z"
@@ -2962,41 +2998,5 @@
     "title": "Directionality of transcriptional regulatory elements",
     "link": "https://www.nature.com/articles/s41467-026-76415-5",
     "date": "2026-09-10T10:09:02.136827Z"
-  },
-  {
-    "journal": "Nature Neuroscience",
-    "title": "Representational learning by optimization of neural manifolds in an olfactory memory network",
-    "link": "https://www.nature.com/articles/s41593-026-02429-3",
-    "date": "2026-09-10T10:09:01.661135Z"
-  },
-  {
-    "journal": "Nature Cell Biology",
-    "title": "The periphery of nuclear speckles defines a spatially and temporally regulated compartment of long-lived intron-retained RNAs that resolves during mitosis",
-    "link": "https://www.nature.com/articles/s41556-026-02040-5",
-    "date": "2026-09-10T10:09:01.461238Z"
-  },
-  {
-    "journal": "Nature Medicine",
-    "title": "COVID-19 vaccination around immune checkpoint inhibitor start and survival in a nationwide cohort of patients with cancer",
-    "link": "https://www.nature.com/articles/s41591-026-04640-y",
-    "date": "2026-09-10T10:09:01.010690Z"
-  },
-  {
-    "journal": "Immunity",
-    "title": "An inflammatory bowel disease-linked lncRNA suppresses transcription factor T-BET expression in T cells to limit intestinal inflammation",
-    "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00318-3?rss=yes",
-    "date": "2026-09-09T10:08:59.027501Z"
-  },
-  {
-    "journal": "Immunity",
-    "title": "Flavin adenine dinucleotide is an endogenous suppressor for cytosolic DNA and RNA sensors to modulate innate immunity",
-    "link": "https://www.cell.com/immunity/fulltext/S1074-7613(26)00261-X?rss=yes",
-    "date": "2026-09-09T10:08:58.908351Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Structure-based design of soluble prefusion-stabilized herpes simplex virus type 2 glycoprotein B antigens",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01014-4?rss=yes",
-    "date": "2026-09-09T10:08:58.085220Z"
   }
 ]
