@@ -1,5 +1,17 @@
 [
   {
+    "journal": "Nature Methods",
+    "title": "Template-based RNA structure prediction advanced through a blind code competition",
+    "link": "https://www.nature.com/articles/s41592-026-03293-6",
+    "date": "2026-12-21T19:39:16.550140Z"
+  },
+  {
+    "journal": "Nature Genetics",
+    "title": "Polygenic risk for schizophrenia is associated with alternative polyadenylation as a molecular mechanism contributing to synaptic impairment",
+    "link": "https://www.nature.com/articles/s41588-026-02878-3",
+    "date": "2026-12-21T19:39:16.182523Z"
+  },
+  {
     "journal": "Molecular Therapy Nucleic Acids",
     "title": "From microRNA inhibition to microRNA precision medicine in atrial fibrillation",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00383-5?rss=yes",
@@ -2986,17 +2998,5 @@
     "title": "Between adaptation and cell death: An ER-localized transcription factor controls cell fate",
     "link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00316-3?rss=yes",
     "date": "2026-09-10T10:09:05.514444Z"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "Engineering suppressor tRNAs for effective treatment of Duchenne muscular dystrophy",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg3466?af=R",
-    "date": "2026-09-10T10:09:02.646152Z"
-  },
-  {
-    "journal": "Nature Communications",
-    "title": "Directionality of transcriptional regulatory elements",
-    "link": "https://www.nature.com/articles/s41467-026-76415-5",
-    "date": "2026-09-10T10:09:02.136827Z"
   }
 ]
