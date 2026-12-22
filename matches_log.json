@@ -1,6 +1,18 @@
 [
   {
     "journal": "Nature Methods",
+    "title": "Evaluating variant effect prediction across viruses",
+    "link": "https://www.nature.com/articles/s41592-026-03256-x",
+    "date": "2026-12-22T17:22:02.657599Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "mTRACE: modification-enabled tracking of RNA-associated cellular events",
+    "link": "https://www.nature.com/articles/s41592-026-03363-9",
+    "date": "2026-12-22T17:22:02.605506Z"
+  },
+  {
+    "journal": "Nature Methods",
     "title": "Template-based RNA structure prediction advanced through a blind code competition",
     "link": "https://www.nature.com/articles/s41592-026-03293-6",
     "date": "2026-12-21T19:39:16.550140Z"
@@ -2986,17 +2998,5 @@
     "title": "A global digital navigator of human health for precision medicine",
     "link": "https://www.nature.com/articles/s41591-026-04621-1",
     "date": "2026-09-11T10:08:49.564346Z"
-  },
-  {
-    "journal": "Developmental Cell",
-    "title": "A thermoregulatory module for timekeeping in Arabidopsis",
-    "link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00280-7?rss=yes",
-    "date": "2026-09-10T10:09:05.629222Z"
-  },
-  {
-    "journal": "Developmental Cell",
-    "title": "Between adaptation and cell death: An ER-localized transcription factor controls cell fate",
-    "link": "https://www.cell.com/developmental-cell/fulltext/S1534-5807(26)00316-3?rss=yes",
-    "date": "2026-09-10T10:09:05.514444Z"
   }
 ]
