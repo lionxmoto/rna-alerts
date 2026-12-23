@@ -1,5 +1,47 @@
 [
   {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "Avoiding a potential error in quantifying site-directed RNA editing",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00370-7?rss=yes",
+    "date": "2026-12-23T16:59:42.410163Z"
+  },
+  {
+    "journal": "Neuron",
+    "title": "Subtypes of neurons in the cerebellar cortex",
+    "link": "https://www.cell.com/neuron/fulltext/S0896-6273(26)00572-6?rss=yes",
+    "date": "2026-12-23T16:59:41.552117Z"
+  },
+  {
+    "journal": "Science Signaling",
+    "title": "A modified lncRNA connects RNA acetylation to sodium channel regulation in pain associated with bone metastases",
+    "link": "https://www.science.org/doi/abs/10.1126/scisignal.aen2361?af=R",
+    "date": "2026-12-23T16:59:40.046300Z"
+  },
+  {
+    "journal": "Science Signaling",
+    "title": "NAT10-dependent acetylation of lncRNA01103 promotes bone metastasis\u2013induced pain by enhancing FGF13- and Nav1.7-mediated nociception",
+    "link": "https://www.science.org/doi/abs/10.1126/scisignal.aeb3675?af=R",
+    "date": "2026-12-23T16:59:40.012269Z"
+  },
+  {
+    "journal": "Nature Cell Biology",
+    "title": "A gatekeeper for RNA silencing",
+    "link": "https://www.nature.com/articles/s41556-026-02164-8",
+    "date": "2026-12-23T16:59:39.008167Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "SARS-CoV-2 maturation driven by a mechano-active nucleocapsid\u2013RNA condensate",
+    "link": "https://www.nature.com/articles/s41586-026-11420-8",
+    "date": "2026-12-23T16:59:37.832327Z"
+  },
+  {
+    "journal": "Nature",
+    "title": "Bottromycin inhibits translation by trapping EF-Tu\u2013Gly-tRNA on the ribosome",
+    "link": "https://www.nature.com/articles/s41586-026-11429-z",
+    "date": "2026-12-23T16:59:37.799257Z"
+  },
+  {
     "journal": "Nature Methods",
     "title": "Evaluating variant effect prediction across viruses",
     "link": "https://www.nature.com/articles/s41592-026-03256-x",
@@ -2956,47 +2998,5 @@
     "title": "RNA-independent cis-autoregulatory circuits within bidirectional gene pairs control metabolism",
     "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei6204?af=R",
     "date": "2026-09-12T10:08:02.748182Z"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "Targeting tumor-associated macrophages using mRNA lipid nanoparticles for cytotoxic T lymphocyte\u2013mediated cancer immunotherapy",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aed9568?af=R",
-    "date": "2026-09-12T10:08:02.576161Z"
-  },
-  {
-    "journal": "Nature Structural & Molecular Biology",
-    "title": "Structured RNA virus genomes",
-    "link": "https://www.nature.com/articles/s41594-026-01888-3",
-    "date": "2026-09-12T10:08:01.289310Z"
-  },
-  {
-    "journal": "Nature Biotechnology",
-    "title": "Moderna flu vaccine wins FDA approval",
-    "link": "https://www.nature.com/articles/s41587-026-03313-y",
-    "date": "2026-09-12T10:08:00.814302Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "Nascent chain folding feeds back on mRNA stability through the ribosome: Consequences for therapeutic mRNA design",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00241-6?rss=yes",
-    "date": "2026-09-11T10:08:57.108692Z"
-  },
-  {
-    "journal": "Science",
-    "title": "Manipulation of protein translation and stem cell self-renewal by CRISPR activation of rRNA transcription",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aeh1348?af=R",
-    "date": "2026-09-11T10:08:53.072674Z"
-  },
-  {
-    "journal": "Science",
-    "title": "Chronic type II interferon promotes tumor growth through mitochondrial RNA\u2013induced type I interferon and prostaglandin synthesis",
-    "link": "https://www.science.org/doi/abs/10.1126/science.aec0002?af=R",
-    "date": "2026-09-11T10:08:53.028070Z"
-  },
-  {
-    "journal": "Nature Medicine",
-    "title": "A global digital navigator of human health for precision medicine",
-    "link": "https://www.nature.com/articles/s41591-026-04621-1",
-    "date": "2026-09-11T10:08:49.564346Z"
   }
 ]
