@@ -1,5 +1,23 @@
 [
   {
+    "journal": "Cell Reports",
+    "title": "VCP-dependent ERAD controls alternative splicing variants that escape mRNA quality control",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01567-6?rss=yes",
+    "date": "2026-12-24T16:59:31.438829Z"
+  },
+  {
+    "journal": "Cell",
+    "title": "In vivo Gene Writing with engineered retrotransposons",
+    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01201-8?rss=yes",
+    "date": "2026-12-24T16:59:31.036985Z"
+  },
+  {
+    "journal": "Cell",
+    "title": "RNA folding drives species-dependent host mRNA partitioning in Ebola virus condensates",
+    "link": "https://www.cell.com/cell/fulltext/S0092-8674(26)01340-1?rss=yes",
+    "date": "2026-12-24T16:59:30.956118Z"
+  },
+  {
     "journal": "Molecular Therapy Nucleic Acids",
     "title": "Avoiding a potential error in quantifying site-directed RNA editing",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00370-7?rss=yes",
@@ -2980,23 +2998,5 @@
     "title": "De novo mutations bridge parental reproductive factors and offspring health",
     "link": "https://www.nature.com/articles/s41591-026-04676-0",
     "date": "2026-09-15T10:09:37.097542Z"
-  },
-  {
-    "journal": "Nature Medicine",
-    "title": "Rethinking the global health system for a new international order",
-    "link": "https://www.nature.com/articles/s41591-026-04622-0",
-    "date": "2026-09-14T10:08:57.497824Z"
-  },
-  {
-    "journal": "Nature Medicine",
-    "title": "Clinical usability of an explainable AI decision support tool and evaluation of multimodal models in NSCLC",
-    "link": "https://www.nature.com/articles/s41591-026-04488-2",
-    "date": "2026-09-13T10:15:37.867153Z"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "RNA-independent cis-autoregulatory circuits within bidirectional gene pairs control metabolism",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aei6204?af=R",
-    "date": "2026-09-12T10:08:02.748182Z"
   }
 ]
