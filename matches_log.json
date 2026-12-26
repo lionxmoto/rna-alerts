@@ -1,6 +1,12 @@
 [
   {
     "journal": "Cell Reports",
+    "title": "Convergent evolution of potently neutralizing and protective human antibodies to a quaternary epitope on enterovirus D68",
+    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01542-1?rss=yes",
+    "date": "2026-12-26T15:59:46.800508Z"
+  },
+  {
+    "journal": "Cell Reports",
     "title": "mRNA vaccination enhances functional antibody responses and engages additional protective epitopes on PfRH5",
     "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01608-6?rss=yes",
     "date": "2026-12-25T17:01:22.368029Z"
@@ -2992,11 +2998,5 @@
     "title": "Novel lipid nanoparticle in a mRNA cancer vaccine drives tumor control via type I IFNs and effector CD8+ T cells",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00247-7?rss=yes",
     "date": "2026-09-16T10:09:07.473647Z"
-  },
-  {
-    "journal": "Molecular Therapy Nucleic Acids",
-    "title": "An mRNA-lipid nanoparticle vaccine targeting the Plasmodium vivax E140 antigen",
-    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00254-4?rss=yes",
-    "date": "2026-09-15T10:09:41.901676Z"
   }
 ]
