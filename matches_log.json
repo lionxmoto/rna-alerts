@@ -1,6 +1,30 @@
 [
   {
     "journal": "Molecular Therapy Nucleic Acids",
+    "title": "Tiny tools, limited impact: Evaluating TnpB and Fanzor for potential HIV-1 cure applications",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00371-9?rss=yes",
+    "date": "2027-01-01T17:55:26.250912Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
+    "title": "Circulating miRNA biomarkers of radiation lethality and dose response in rhesus macaques following 7.2 and 7.6 Gy total-body irradiation",
+    "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00390-2?rss=yes",
+    "date": "2027-01-01T17:55:26.142824Z"
+  },
+  {
+    "journal": "Nature Cell Biology",
+    "title": "Curiosity beyond the next mountain",
+    "link": "https://www.nature.com/articles/s41556-026-02176-4",
+    "date": "2027-01-01T17:55:20.860917Z"
+  },
+  {
+    "journal": "Nature Methods",
+    "title": "Protein-guided RNA barcoding links transcriptomes to synaptic architecture",
+    "link": "https://www.nature.com/articles/s41592-026-03391-5",
+    "date": "2027-01-01T17:55:20.631309Z"
+  },
+  {
+    "journal": "Molecular Therapy Nucleic Acids",
     "title": "Dual mRNA delivery corrects physical and biochemical deficits in a mouse model of trifunctional protein deficiency",
     "link": "https://www.cell.com/molecular-therapy-family/nucleic-acids/fulltext/S2162-2531(26)00389-6?rss=yes",
     "date": "2026-12-28T20:37:06.180145Z"
@@ -2974,29 +2998,5 @@
     "title": "Susumu Tonegawa (1939\u20132026)",
     "link": "https://www.cell.com/neuron/fulltext/S0896-6273(26)00669-0?rss=yes",
     "date": "2026-09-17T10:08:38.071933Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "Viral infection activates the IRF1-BAK axis to drive mitochondria-derived inflammation",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01046-6?rss=yes",
-    "date": "2026-09-17T10:08:37.504336Z"
-  },
-  {
-    "journal": "Cell Reports",
-    "title": "MG53 suppresses IRF7 to reprogram macrophages and promote antitumor immunity in pancreatic ductal adenocarcinoma",
-    "link": "https://www.cell.com/cell-reports/fulltext/S2211-1247(26)01078-8?rss=yes",
-    "date": "2026-09-17T10:08:37.271187Z"
-  },
-  {
-    "journal": "Science Advances",
-    "title": "Maternal-fetal immune conflict contributes to male-specific impairments in a mouse model of neurodevelopmental disorders",
-    "link": "https://www.science.org/doi/abs/10.1126/sciadv.aeg0779?af=R",
-    "date": "2026-09-17T10:08:36.498481Z"
-  },
-  {
-    "journal": "Nature",
-    "title": "Targeted genomic integration and rearrangement using prime assembly",
-    "link": "https://www.nature.com/articles/s41586-026-11024-2",
-    "date": "2026-09-17T10:08:32.080429Z"
   }
 ]
